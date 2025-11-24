@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "freelancer-476916",
+  "private_key_id": "1703e2c93b82e5aab230d9bed5e5ac1e14808047",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvAIBADANBgkqhkiG9w0BAQEFAASCBKYwggSiAgEAAoIBAQC5nzwNchNzigYp\nW53sff317LRSGrMJTJIwOHzmKHgAwL7gB566inwCiY+vMUvrxJX77ODfr3bteCqC\n3Q2x1XRAzi4gpkB+h9ugElkFUqlRRS2sMCPZ3cwq5AqJ9Djch3C7fE5zr8vm1KCR\nrClRCCKY7ZEBDMU6FFrsvWE4Fyooe9ZywUYLA1yxWgCmJsgSje8Ef7jYf1Y0BH3d\np7gBGG1RDXGg1rG+umWp+gBA1jqT1oPYF1kCBAzE1c5C6UbGpdZ8/bmt4QQiEdyG\nDvZ+gWej42c9r/A27BFpuFKTxsLv2WBhJPpL4ZByZJiHLd5PoDw5eF4Stn2b+rFl\nlFLPhihZAgMBAAECggEAFyZPJaCiYSSXteD7kjbY3Uq05u/2P+zFJx8mYYhuxe5D\n59n/b2WNx327NhbUcH4bE/kUBwWhtAZKa/lwZ6s2tU3ZdiAx1y3vo7giEs4/OFfj\ntS+oSve0yq0XzOJw1H0OP82mFZq5N+uw7lX9raHRecfYD5zVfJO1DsUkGqwV6Ygo\nuhF1h/0AotQtggzFXicp57EW7APU4p2BKYrFepaDAQvY8VNfGJpCepxKWQ2tpm+k\nC7hK91EhTcIkB0yI2OKl0aoWZ0DKrsANxR2HnCrE6Tfwl7Ut8nuOHVtto2/tdmiU\nxVyw0xaE5oSJB2OpatXAkiN8kYxXgX8i35JrizmCQQKBgQDrmz/h17/0M42k9x0s\nhv51WP1vwcpg9yjvM8Ko1gikSG/H5xY52lLxX/q0m+y5oCXW2OMGn9iwMQYSod3h\n7pZBhhghfjZPx3jLfbXFMqdW5DQnIfXYKlstSeuQj1mi1bhyUKONmoCrUrd9h6lu\nEu8+Tm7UvQvQ1CgIEstV7+pyQQKBgQDJsGQjYPS7tJS7nQzoH713+a3ThXFhtGoG\nXTDyK08BF8etRG2rU4xMFKIUuTIZk5tsxfBIS2tZ2x6uSMKBQDxBVLjzqS7eyvaT\nS9APrbX9IFy2lIA2HsV38ooSPTGjR8ooH8Ca+RXhjk4CRrtcwGBHsdnK44r35NVo\n9qkFV2EAGQKBgGUG7z+iSfcm3Afuxp2/TQF4pUP0rxkhInZflYrcLFx1iykG2Cr6\niTJjW5dyfPGj0FXuLns6s6npe5clvYURz3BNVa+W9ScEe7GWOAlVDRhfRlW5ZDfL\nAcnLtq0IKwF971dlaJxhsebE01WKhIZkrB3ld/TVE2n6byf3FyXEeJ2BAoGAX3aq\nL0S5Eg+LRrIzZbuARsVbTX8gB4sJlDGP9VAiePX0gUKeVjWZdnldrklqOUjwjC+0\nZ8Oq8EES6JNv3RW2b4XWdR5jHPkcdOOxe3pRZZpnx9PKS9OMzBV03OUyFYLpYMyG\nsdOsU7Kzocgw7tnvuH+qAqppIKSjjqcRoYGWXCECgYBaKOG/krq3sZF2ktK5lHAr\nQFppl3olaSWPVd/ig+vHLDDcE4jrWnpuudFuzBeZYr0toKu+rdpZhrobd1xt4jy+\n9EupAFyuzLS2cXQI6uMk8NDKeSmIdgfI+ped8hxlaS8HesdGMDFe/sSJfjJ1jzWY\n6FgtLZsojzKa87HwSmLjgQ==\n-----END PRIVATE KEY-----\n",
+  "client_email": "freelance-project-recruitment@freelancer-476916.iam.gserviceaccount.com",
+  "client_id": "112977323472144120877",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/freelance-project-recruitment%40freelancer-476916.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
